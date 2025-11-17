@@ -1,0 +1,373 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: linear-gradient(orange, white, 96%, orange);
+}
+
+.container{
+    margin: 0 auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+    max-width: 1436px;
+}
+
+a{
+    text-decoration: none;
+    width: fit-content;
+}
+
+header{
+    margin-top: 105px;
+    margin-bottom: 25px;
+}
+
+.logo__wraper{
+    display: flex;
+    flex-direction: row;
+    padding-left: 34px;
+}
+
+.header__logo{
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 900;
+    font-size: 25px;
+    align-self: center;
+}
+
+.header__nav__list{
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__burger__menu{
+    box-shadow: none;
+    border: none;
+    background: none;
+    align-items: center;
+    display: none;
+}
+
+.header__nav__element{
+    align-self: center;
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 30px;
+    color: #000000;
+}
+
+.bascket__btn{
+    background: none;
+    border: none;
+    box-shadow: none;
+}
+
+.header__nav__element__main{
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 30px;
+    color: #000000;
+}
+
+.header__wraper{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 420px;
+}
+
+.welcome__wraper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.welcome__info__wraper {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding-left: 43px;
+}
+
+.welcome__title {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 800;
+    font-size: 32px;
+    line-height: 39px;
+    color: #000000
+}
+
+.welcome__par {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #000000;
+}
+
+.welcome__btn {
+    background-color: red;
+    background: #E62626;
+    border-radius: 50px;
+    padding: 14px 18px;
+    border: transparent;
+    font-family: 'Montserrat';
+    font-size: 24px;
+    color: white;
+}
+
+.welcome__img__wraper {
+    margin-bottom: 106px;
+}
+
+.welcome__img{
+    width: 600px;
+    height: 600px;
+}
+
+.menu__title {
+    font-family: 'Montserrat';
+    font-weight: 500;
+    font-size: 45px;
+    color: #000000;
+    justify-self: center;
+    margin-bottom: 38px;
+}
+
+.menu__wraper {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 42px;
+    margin-bottom: 203px;
+}
+
+.menu__element__wraper {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu__img{
+    width: 450px;
+    height: 300px;
+    border-radius: 50px;
+}
+
+.menu__element__title {
+    font-family: 'Montserrat';
+    font-weight: 500;
+    font-size: 35px;
+    color: #000000;
+}
+
+.footer__info {
+    align-items: center;
+    justify-content: center;
+}
+
+.footer__info__list {
+    display: flex;
+    gap: 101px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 45px;
+}
+
+.footer__info__element {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 20px;
+    color: #000000;
+}
+
+.footer__info__first__element{
+    font-family: 'Montserrat';
+    font-weight: 500;
+    font-size: 20px;
+    color: #000000;
+}
+
+.footer__rights__list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 22px;
+}
+
+.footer__rights__element {
+    font-family: 'Montserrat';
+    font-weight: 500;
+    font-size: 20px;
+    color: #000000;
+}
+
+.footer__socials__list {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+}
+
+@media(max-width: 1490px){
+    .menu__wraper{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+}
+
+@media(max-width: 1381px){
+    .header__wraper{
+        gap: 320px;
+    }
+}
+
+@media(max-width: 1300px){
+    .header__wraper{
+        gap: 220px;
+        justify-content: space-between;
+    }
+}
+
+@media(max-width: 1250px){
+    .welcome__img{
+        width: 450px;
+        height: 450px;
+    }
+}
+
+@media(max-width: 1200px){
+    .header__nav__list{
+        gap: 75px;
+    }
+
+    .header__wraper{
+        gap: 150px;
+    }
+}
+
+@media(max-width: 1050px){
+    .welcome__img{
+        width: 350px;
+        height: 350px;
+    }
+
+    .welcome__title{
+        font-size: 28px;
+    }
+
+    .header__nav__list{
+        display: none;
+    }
+
+    .header__burger__menu{
+        display: inline-block;
+        position: absolute;
+        top: 112px;
+        right: 48px;
+    }
+}
+
+@media(max-width: 1000px){
+    .footer__info__element{
+        font-size: 15px;
+    }
+
+    .footer__info__list{
+        gap: 85px;
+        max-width: 1436px
+    }
+}
+
+@media(max-width: 900px){
+    .welcome__img{
+        width: 300px;
+        height: 300px;
+    }
+}
+
+@media(max-width: 850px){
+    .welcome__wraper{
+        display: flex;
+        flex-direction: column-reverse;
+        margin-bottom: 106px;
+    }
+
+    .welcome__info__wraper{
+        justify-items: center;
+        align-items: center;
+    }
+
+    .welcome__img__wraper{
+        margin-bottom: 55px;
+        align-items: center;
+    }
+}
+
+@media(max-width: 780px){
+    .footer__info__element{
+        max-width: fit-content;
+        text-align: center;
+    }
+}
+
+@media(max-width: 550px){
+    .footer__info__list{
+        flex-direction: column;
+        gap: 40px;
+        margin-bottom: 70px;
+    }
+}
+
+@media(max-width: 535px){
+    .menu__wraper{
+        max-width: 1436px
+    }
+
+    .menu__img{
+        width: 350px;
+        height: 250px;
+    }
+}
+
+@media(max-width: 500px){
+    .header__logo{
+        font-size: 20px;
+    }
+
+    .welcome__title{
+        font-size: 25px;
+    }
+
+    .welcome__par{
+        font-size: 14px;
+    }
+}
+
+@media(max-width: 350px){
+    .header__logo{
+        font-size: 17px;
+        text-align: center;
+    }
+
+    .welcome__title{
+        font-size: 20px;
+        text-align: center;
+    }
+}
